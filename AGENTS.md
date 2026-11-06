@@ -30,4 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Data access goes through `src/api/*` (books, orders) using `VITE_BACKEND_URL`; when unset they fall back to mock data in `src/data/books.ts`, so a REST backend can be swapped in without touching UI.
+- Define category options and their type in the shared catalogue, and reuse those options for navigation, filters and search validation so new categories work everywhere.
 - Cart, currency and promo state live in a persisted Zustand store (`src/store/cart.ts`); pricing rules (shipping, promos) are pure functions there and covered by tests.
