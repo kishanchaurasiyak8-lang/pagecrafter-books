@@ -78,7 +78,7 @@ function Index() {
       </div>
       <div>
         <h4 className="mb-3 font-sans text-xs font-bold uppercase tracking-widest text-muted-foreground">Price</h4>
-        <Slider min={0} max={maxPrice} step={1} value={range} onValueChange={(v) => setRange([v[0], v[1]])} />
+        <Slider min={0} max={maxPrice} step={1} value={range} onValueChange={(v) => setRange([v[0] ?? 0, v[1] ?? maxPrice])} />
         <div className="mt-2 flex justify-between text-xs text-muted-foreground"><span>{price(range[0])}</span><span>{price(range[1])}</span></div>
       </div>
       <div>

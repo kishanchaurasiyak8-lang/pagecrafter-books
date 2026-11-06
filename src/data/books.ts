@@ -61,9 +61,9 @@ const base: Omit<Book, "cover" | "reviews" | "authorBio" | "sample" | "publisher
 
 export const BOOKS: Book[] = base.map((b, i) => ({
   ...b,
-  cover: covers[i % covers.length],
+  cover: covers[i % covers.length]!,
   language: "English",
-  publisher: ["Hollow Press", "Northbound Books", "Lantern & Co."][i % 3],
+  publisher: ["Hollow Press", "Northbound Books", "Lantern & Co."][i % 3]!,
   authorBio: `${b.author} is an award-winning writer whose work has been translated into more than a dozen languages. They live between the city and the coast, and are currently at work on their next book.`,
   sample: `${b.synopsis}\n\nChapter One\n\nThe morning arrived the way it always did here — slowly, as if asking permission. Light pooled at the edges of things before it dared to cross the floor. I remember thinking that if I stayed very still, the day might forget about me entirely.\n\nIt did not. Days rarely do.`,
   reviews: [

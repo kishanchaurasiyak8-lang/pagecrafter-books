@@ -2,7 +2,7 @@
  * REST client. Set VITE_BACKEND_URL to point at your backend.
  * When unset, API functions fall back to local mock data.
  */
-export const API_BASE_URL: string = (import.meta.env.VITE_BACKEND_URL as string | undefined) ?? "";
+export const API_BASE_URL: string = (import.meta.env["VITE_BACKEND_URL"] as string | undefined) ?? "";
 
 export const hasBackend = () => API_BASE_URL.length > 0;
 

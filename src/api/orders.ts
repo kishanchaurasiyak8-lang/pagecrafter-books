@@ -13,7 +13,7 @@ export interface OrderPayload {
   items: { bookId: string; quantity: number; price: number }[];
   shipping: ShippingAddress;
   paymentMethod: "stripe" | "cod";
-  promoCode?: string;
+  promoCode?: string | undefined;
   total: number;
   currency: string;
 }
