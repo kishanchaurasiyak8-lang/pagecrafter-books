@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Data access goes through `src/api/*` (books, orders) using `VITE_BACKEND_URL`; when unset they fall back to mock data in `src/data/books.ts`, so a REST backend can be swapped in without touching UI.
+- Cart, currency and promo state live in a persisted Zustand store (`src/store/cart.ts`); pricing rules (shipping, promos) are pure functions there and covered by tests.
