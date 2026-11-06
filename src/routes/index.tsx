@@ -15,7 +15,7 @@ import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { usePrice } from "@/store/cart";
 
-const searchSchema = z.object({ genre: z.enum(["Fiction", "Non-Fiction", "Tech", "Academic", "Classics"]).optional() });
+const searchSchema = z.object({ genre: z.enum(CATEGORIES).optional() });
 
 export const Route = createFileRoute("/")({
   validateSearch: searchSchema,
